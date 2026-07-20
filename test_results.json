@@ -1,0 +1,32 @@
+[
+  {
+    "test_name": "login_with_valid_credentials",
+    "category": "positive",
+    "passed": true
+  },
+  {
+    "test_name": "login_with_empty_username",
+    "category": "negative",
+    "passed": true
+  },
+  {
+    "test_name": "login_with_empty_password",
+    "category": "negative",
+    "passed": true
+  },
+  {
+    "test_name": "login_with_incorrect_password",
+    "category": "negative",
+    "passed": true
+  },
+  {
+    "test_name": "login_with_sql_injection",
+    "category": "negative",
+    "passed": true
+  },
+  {
+    "test_name": "login_with_null_username",
+    "category": "negative",
+    "passed": true
+  }
+]

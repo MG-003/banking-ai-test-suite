@@ -1,0 +1,50 @@
+[
+  {
+    "test_name": "login_with_valid_credentials",
+    "description": "Testing successful login with valid credentials",
+    "username": "john",
+    "password": "demo",
+    "expected_result": "pass",
+    "category": "positive"
+  },
+  {
+    "test_name": "login_with_empty_username",
+    "description": "Testing failed login with empty username",
+    "username": "",
+    "password": "demo",
+    "expected_result": "fail",
+    "category": "negative"
+  },
+  {
+    "test_name": "login_with_empty_password",
+    "description": "Testing failed login with empty password",
+    "username": "john",
+    "password": "",
+    "expected_result": "fail",
+    "category": "negative"
+  },
+  {
+    "test_name": "login_with_incorrect_password",
+    "description": "Testing failed login with incorrect password",
+    "username": "john",
+    "password": "wrong",
+    "expected_result": "fail",
+    "category": "negative"
+  },
+  {
+    "test_name": "login_with_sql_injection",
+    "description": "Testing failed login with SQL injection attempt in username",
+    "username": "john' OR '1'='1",
+    "password": "demo",
+    "expected_result": "fail",
+    "category": "negative"
+  },
+  {
+    "test_name": "login_with_null_username",
+    "description": "Testing failed login with null username",
+    "username": null,
+    "password": "demo",
+    "expected_result": "fail",
+    "category": "negative"
+  }
+]
